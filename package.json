@@ -1,0 +1,23 @@
+{
+  "name": "lumen-atelier",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "LUMEN° 流明 — an interactive optical darkroom: four generative Canvas 2D forms, hold-to-expose, a 2× print export and a warm-paper exhibition. Built into one offline HTML file with zero runtime dependencies.",
+  "license": "MIT",
+  "scripts": {
+    "dev": "node scripts/serve.mjs --dev",
+    "build": "node scripts/build.mjs",
+    "preview": "node scripts/serve.mjs",
+    "verify": "node scripts/verify.mjs",
+    "fonts": "node scripts/fetch-fonts.mjs"
+  },
+  "devDependencies": {
+    "axe-core": "^4.10.3",
+    "esbuild": "^0.28.2",
+    "playwright-core": "^1.66.0"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
